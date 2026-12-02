@@ -1,4 +1,4 @@
-<h2>Hi, I'm Forxy&nbsp;<img src="./clawd-coffee.svg" height="48" alt="Clawd Coffee"></h2>
+<h2>Hi, I'm Forxy&nbsp;<img src="./clawd-coffee.svg" height="48" alt="Clawd Coffee"></h1>
 
 University student studying **Technology**. I design the look, write the code, edit the content, and use AI to move faster and push ideas further.
 
