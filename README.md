@@ -2,13 +2,13 @@
 
 University student studying **Technology**. I design the look, write the code, edit the content, and use AI to move faster and push ideas further.
 
-### What I work on
+### $\color{#FF4F00}{\textbf{\textsf{What I work on}}}$
 
 - **AI & Automation** &mdash; Autonomous agents, RAG pipelines, semantic search, LangChain, and n8n workflows
 - **Web & Tools** &mdash; Personal web apps, interactive interfaces, and everyday productivity tools
-- **Design & Content** &mdash; UI/visual design and content editing
+- **Design & Content** &mdash; UI/visual design and content editing### $\color{#FF4F00}{\textbf{\textsf{Tech stack}}}$
 
-### $\color{#38BDF8}{\textbf{\textsf{Tech stack}}}$
+### $\color{#FF4F00}{\textbf{\textsf{Tech stack}}}$
 
 **Web**
 
