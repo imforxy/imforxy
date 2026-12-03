@@ -8,7 +8,7 @@ University student studying **Technology**. I design the look, write the code, e
 - **Web & Tools** &mdash; Personal web apps, interactive interfaces, and everyday productivity tools
 - **Design & Content** &mdash; UI/visual design and content editing
 
-### $\color{#FF8C00}{\textsf{### Tech Stack}}$
+### $\color{#38BDF8}{\textbf{\textsf{Tech stack}}}$
 
 **Web**
 
